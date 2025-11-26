@@ -1,0 +1,51 @@
+id_produto,nome,categoria,preco
+1,Notebook Pro,Eletrônicos,3500
+2,Notebook Pro,Eletrônicos,3500
+3,Mouse Ótico,Eletrônicos,50
+4,Teclado Mecânico,Eletrônicos,250
+5,Monitor 24,Eletrônicos,900
+6,Cadeira Gamer,Móveis,1500
+7,Mochila Executiva,Acessórios,120
+8,Smartphone X,Eletrônicos,2800
+9,Tablet Y,Eletrônicos,1500
+10,Impressora Z,Eletrônicos,700
+11,"Câmera ??",Eletrônicos,2000
+12,Fone Sem Fio,Eletrônicos,300
+13,Luminária Desk,Móveis,90
+14,HD Externo 1TB,Eletrônicos,400
+15,SSD 512GB,Eletrônicos,350
+16,Mouse Pad,Acessórios,25
+17,Cabo HDMI,Acessórios,20
+18,Webcam HD,Eletrônicos,130
+19,Cadeira Escritório,Móveis,500
+20,Pen Drive 64GB,Eletrônicos,40
+21,Notebook ABC,Eletrônicos,-200
+22,Smartwatch W,Eletrônicos,500
+23,Teclado Barato,Eletrônicos,0
+24,Extensão 5m,Acessórios,35
+25,Laptop Ultra,Eletrônicos,4200
+26,Monitor Curvo 27,Eletrônicos,1700
+27,Caixa de Som,Acessórios,80
+28,Hub USB,Acessórios,60
+29,GTX Placa Video,Eletrônicos,2200
+30,Lente Camera,Eletrônicos,1500
+31,Cadeira Reclinável,Móveis,900
+32,Mochila Casual,Acessórios,110
+33,Garrafa Térmica,Acessórios,70
+34,Teclado Gamer,Eletrônicos,300
+35,Mouse Gamer,Eletrônicos,150
+36,SSD 1TB,Eletrônicos,550
+37,Adaptador Tipo C,Acessórios,45
+38,"Produto###",Eletrônicos,999
+39,Hub Rede,Acessórios,60
+40,Câmara Full HD,Eletrônicos,850
+41,Carregador Turbo,Eletrônicos,100
+42,Tablet Mini,Eletrônicos,1200
+43,Cabo USB,Acessórios,15
+44,HD 2TB,Eletrônicos,600
+45,Luminária Smart,Eletrônicos,140
+46,Pen Drive 128GB,Eletrônicos,90
+47,Headset Gamer,Eletrônicos,350
+48,Tripé Profissional,Acessórios,200
+49,Monitor 32,Eletrônicos,2000
+50,Teclado Premium,Eletrônicos,500

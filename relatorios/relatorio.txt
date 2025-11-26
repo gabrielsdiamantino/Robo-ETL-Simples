@@ -1,0 +1,11 @@
+
+RELATÓRIO DE PROCESSAMENTO - 2025-11-26 19:12:48.119531
+
+Total Clientes: 50
+Total Produtos: 50
+Total Pedidos: 50
+
+Pedidos com quantidade inválida: 2
+Pedidos com data inválida: 1
+Produtos com preço inválido: 2
+CEP inválido em clientes: 5
